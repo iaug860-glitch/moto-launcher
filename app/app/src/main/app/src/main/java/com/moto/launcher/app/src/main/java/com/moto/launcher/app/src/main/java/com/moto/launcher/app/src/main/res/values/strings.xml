@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MotoLauncher</string>
+    <string name="service_desc">Перехват кнопок громкости для управления лаунчером</string>
+    <string name="menu_nav">Навигация</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_back">Назад</string>
+    <string name="speed_unit">км/ч</string>
+</resources>
